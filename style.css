@@ -1,0 +1,182 @@
+body {
+    margin: 0;
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    background: #222;
+    border-bottom: 1px solid red;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-box {
+    width: 80px;
+    height: 60px;
+    border: 2px solid slateblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 2em;
+    color: blueviolet;
+    
+}
+
+.tagline {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    font-style: italic;
+    color: tomato;
+    letter-spacing: 5px;
+    text-transform: capitalize;
+    
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+  
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.nav-links a:hover{
+    color: skyblue;
+}
+
+.nav-icons span {
+    margin-left: 10px;
+    font-size: 2rem;
+    color: orangered;
+
+}
+
+
+
+/* MAIN CONTENT */
+.content {
+    padding: 60px 25px;
+    max-width: 1000px;
+    margin: auto;
+    /*border: 1px solid red;*/
+}
+
+.you {
+    font-weight: bold;
+    margin-right: 10px;
+    font-size: 85px;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    font-style: normal;
+}
+
+.small-italic {
+    font-style: italic;
+    opacity: 0.7;
+    margin-bottom: 20px;
+    letter-spacing: 6px;
+}
+
+.big-text {
+    
+    /*margin: 0;*/
+    font-weight: bold;
+    font-size: 85px;
+    font-style: normal;
+    letter-spacing: 20px;
+    text-transform: uppercase;
+    color: white;
+}
+
+.handwritten {
+    font-family: "Comic Sans MS", cursive;
+    font-size: 1.4rem;
+    margin-top: 20px;
+    letter-spacing: 12px;
+    color: antiquewhite;
+}
+
+.bottom-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 40px;
+}
+
+.body-copy {
+    max-width: 750px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    opacity: 0.85; 
+    line-height: 2em; 
+}
+
+.side-note {
+    font-family: "Comic Sans MS", cursive;
+    font-size: 1rem;
+    max-width: 200px; 
+    border-left: 2px solid blanchedalmond; 
+    padding-left: 40px;
+    line-height: 2em;
+    
+}
+
+
+
+/* RESPONSIVE BREAKPOINTS */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .big-text {
+        font-size: 3rem;
+    }
+
+    .bottom-row {
+        flex-direction: column;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .big-text {
+        font-size: 2.3rem;
+    }
+
+    .handwritten {
+        font-size: 1.2rem;
+    }
+
+    .side-note {
+        max-width: 100%;
+    }
+}
